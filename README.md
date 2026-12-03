@@ -9,7 +9,7 @@
 **One reader for your EPUBs, web novels and webtoons.**
 Read local files, follow new chapters from your own tracker server, and keep progress, bookmarks and notes in sync between your phone and your computer.
 
-[![Latest release](https://img.shields.io/github/v/release/OWNER/prism-reader?label=latest&style=flat-square)](https://github.com/OWNER/prism-reader/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/raj248/prism-reader?label=latest&style=flat-square)](https://github.com/raj248/prism-reader/releases/latest)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
 ![Platforms](https://img.shields.io/badge/platforms-Android%20%C2%B7%20Windows%20%C2%B7%20Linux-lightgrey?style=flat-square)
 
@@ -63,7 +63,7 @@ Prism Reader puts that in one app:
 
 ## Download
 
-Get the latest build from the **[Releases page](https://github.com/OWNER/prism-reader/releases/latest)**.
+Get the latest build from the **[Releases page](https://github.com/raj248/prism-reader/releases/latest)**.
 
 | Platform | File | Notes |
 | --- | --- | --- |
@@ -127,7 +127,7 @@ After you've installed it, the app checks this repository for newer releases and
 ## Getting started
 
 ### 1. Install
-Download the file for your system from the [Releases page](https://github.com/OWNER/prism-reader/releases/latest) and install it (see [Download](#download)).
+Download the file for your system from the [Releases page](https://github.com/raj248/prism-reader/releases/latest) and install it (see [Download](#download)).
 
 ### 2. Read your own EPUBs
 1. Open **Settings, Library** and add the folders that hold your books. On Android the app asks for access to your files the first time.
@@ -175,7 +175,7 @@ Yes. Create a guest token for them (and revoke it any time). They get their own 
 No. Hiding a book only moves it to the hidden library on your devices; it isn't security. Whether guests can see a book is a separate setting (public or not).
 
 **Some chapters show placeholder images. Can I fix that?**
-Open the book and choose **Fix missing images**. The server downloads the failed images again and the repaired chapters arrive on the next sync. Server owners can do it for every book from the library menu.
+Open the book and choose **Fix missing images**. The server downloads the failed images again and the repaired chapters arrive on the next sync. Server raj248s can do it for every book from the library menu.
 
 **Why does Android ask for "all files access"?**
 Only to scan the folders you chose for EPUBs. If you just open files from your file manager, no extra access is needed.
@@ -190,7 +190,7 @@ Install the new release over the old one. The app also tells you when a newer re
 Yes. Prism Reader is free software under the [GPL-3.0](LICENSE).
 
 **I found a bug or have an idea.**
-Please [open an issue](https://github.com/OWNER/prism-reader/issues). Which version you're on (Settings, About) and what you were doing help a lot.
+Please [open an issue](https://github.com/raj248/prism-reader/issues). Which version you're on (Settings, About) and what you were doing help a lot.
 
 ---
 
